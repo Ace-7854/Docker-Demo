@@ -1,0 +1,20 @@
+To help understand docker: run the following
+
+Build the image - 
+` docker build -t weather-app . `
+
+Run the container - 
+` docker run weather-app `
+
+after it has ran, and it works...
+try running 
+`pip list`
+
+It won't recognize 'pip' as it isnt part of the WSL it is purely part of the container. The WSL does not have pip
+
+Now run -
+`docker run -it weather-app /bin/bash`
+
+Then - 
+` pip list `
+Now you will see requests
